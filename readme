@@ -1,0 +1,12 @@
+# Attendance System (Python + OpenCV + InsightFace ArcFace)
+
+A real-time face attendance system for competitions, using InsightFace (ArcFace) for high-accuracy recognition, OpenCV for camera/UI, and Google Sheets for logging.
+
+## Features
+- ArcFace embeddings via InsightFace for robust recognition
+- Smooth bounding boxes and stable labels across frames
+- Accuracy displayed as percentage
+- Buffered, asynchronous logging to Google Sheets
+- Modular, production-ready structure
+
+## Project Structure
